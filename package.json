@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "vitest": "^4.0.17"
+    "vitest": "^4.1.0"
   },
   "scripts": {
     "test": "vitest run"
